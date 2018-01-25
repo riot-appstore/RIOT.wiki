@@ -49,5 +49,6 @@ For some, a wildcard is used and the `%` is replace by one or more `x` in the pa
     * CFLAGS_FPU overwritten (force had floats for compat)
     * Global CFLAGS defines (not checked headers)
     * Global CFLAGS error disable
-* DIRS +=
+* DIRS += depending on MODULE (in Makefile.include, not Makefile).
+* CFLAGS to set private only symbol (-DFIXMATH_NO_CACHE)
 
