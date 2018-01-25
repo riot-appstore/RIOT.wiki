@@ -6,7 +6,7 @@ As its in `Makefile.include` everything is considered public !
 
 * Define the MODULE header (USEMODULE_INCLUDES)
     * Define a MODULE header dependency (posix/include)
-* Append to a global variable on a module inclusion (with wildcard...)
+* Append to a global variable in a module is included (with wildcard...)
   * Define the module header: USEMODULE_INCLUDES
   * DIRS
   * CFLAGS
@@ -33,10 +33,21 @@ For some, a wildcard is used and the `%` is replace by one or more `x` in the pa
 
 * Also USEMODULE_INCLUDES
 * Some modules add `USEMODULE_INCLUDES += $(RIOTBASE)/sys/posix/include` should not that be a `posix_headers` dependencies somehow ?
-*
 
 #### pkgs
 
+* Define PKG_BUILDDIR for current package and use it
+* INCLUDES += -I
+    * $(PKGDIRBASE)/name/subdirs
+    * $(PKG_BUILDDIR)/
+    * $(RIOTBASE)/pkg/name
+    * $(RIOTPKG)/name
 
-
+* CFLAGS to disable warnings for TOOLCHAIN == llvm (globally disabled)
+* CFLAGS configuration for pkg header (-DHEATSHRINK_DYNAMIC_ALLOC=0)
+* Nordic
+    * CFLAGS_FPU overwritten (force had floats for compat)
+    * Global CFLAGS defines (not checked headers)
+    * Global CFLAGS error disable
+* DIRS +=
 
