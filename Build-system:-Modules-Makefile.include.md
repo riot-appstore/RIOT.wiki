@@ -43,6 +43,7 @@ For some, a wildcard is used and the `%` is replace by one or more `x` in the pa
     * $(PKG_BUILDDIR)/
     * $(RIOTBASE)/pkg/name
     * $(RIOTPKG)/name
+    * $(PKGDIRBASE)/name/riotbuild
 
 * CFLAGS to disable warnings for TOOLCHAIN == llvm (globally disabled)
 * CFLAGS configuration for pkg header (-DHEATSHRINK_DYNAMIC_ALLOC=0)
@@ -53,6 +54,7 @@ For some, a wildcard is used and the `%` is replace by one or more `x` in the pa
 * DIRS += depending on MODULE (in Makefile.include, not Makefile).
 * CFLAGS to set private only symbol (-DFIXMATH_NO_CACHE)
 * CFLAGS += -DSOCK_HAS_IPV6
+* SOCK_HAS_IPV6 enclosed in two nested ifneq($(filter lwip_abcdef $(USEMODULE))
 * LINKFLAGS += `sdl-config --libs`
 * INCLUDES += -I$(RIOTBASE)/sys/posix/include
 
