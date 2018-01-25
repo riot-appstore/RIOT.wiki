@@ -53,4 +53,6 @@ For some, a wildcard is used and the `%` is replace by one or more `x` in the pa
 * DIRS += depending on MODULE (in Makefile.include, not Makefile).
 * CFLAGS to set private only symbol (-DFIXMATH_NO_CACHE)
 * CFLAGS += -DSOCK_HAS_IPV6
+* LINKFLAGS += `sdl-config --libs`
+* INCLUDES += -I$(RIOTBASE)/sys/posix/include
 
