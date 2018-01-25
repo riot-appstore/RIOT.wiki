@@ -11,6 +11,7 @@ As its in `Makefile.include` everything is considered public !
   * DIRS
   * CFLAGS
   * UNDEF (linker flag)
+
 * Append to a global variable on a 
 
 
@@ -51,4 +52,5 @@ For some, a wildcard is used and the `%` is replace by one or more `x` in the pa
     * Global CFLAGS error disable
 * DIRS += depending on MODULE (in Makefile.include, not Makefile).
 * CFLAGS to set private only symbol (-DFIXMATH_NO_CACHE)
+* CFLAGS += -DSOCK_HAS_IPV6
 
