@@ -30,10 +30,6 @@ For some, a wildcard is used and the `%` is replace by one or more `x` in the pa
 
 > Note: for `at86rf23%` and `at86rf21%`, radios are actually implemented by `at86rf2xx` module and have a normal dependency in here.
 
-#### sys
-
-* Also USEMODULE_INCLUDES
-* Some modules add `USEMODULE_INCLUDES += $(RIOTBASE)/sys/posix/include` should not that be a `posix_headers` dependencies somehow ?
 
 #### pkgs
 
@@ -57,4 +53,11 @@ For some, a wildcard is used and the `%` is replace by one or more `x` in the pa
 * SOCK_HAS_IPV6 enclosed in two nested ifneq($(filter lwip_abcdef $(USEMODULE))
 * LINKFLAGS += `sdl-config --libs`
 * INCLUDES += -I$(RIOTBASE)/sys/posix/include
+
+
+#### sys
+
+* Also USEMODULE_INCLUDES
+* Some modules add `USEMODULE_INCLUDES += $(RIOTBASE)/sys/posix/include` should not that be a `posix_headers` dependencies somehow ?
+*
 
