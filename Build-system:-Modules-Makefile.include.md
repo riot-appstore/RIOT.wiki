@@ -1,6 +1,9 @@
 This describe what I found in modules/packages `Makefile.include` files.
 I ignore boards/cpu and the main Makefile.include.
 
+<!---
+Uncomment when finished
+
 #### Summary of features
 
 As its in `Makefile.include` everything is considered public !
@@ -14,7 +17,7 @@ As its in `Makefile.include` everything is considered public !
   * UNDEF (linker flag)
 
 * Append to a global variable on a 
-
+--->
 
 
 #### Drivers
