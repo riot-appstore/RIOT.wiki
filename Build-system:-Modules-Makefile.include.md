@@ -1,4 +1,5 @@
 This describe what I found in modules/packages `Makefile.include` files.
+I ignore boards/cpu and the main Makefile.include.
 
 #### Summary of features
 
