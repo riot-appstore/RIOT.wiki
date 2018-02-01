@@ -63,5 +63,15 @@ For some, a wildcard is used and the `%` is replace by one or more `x` in the pa
 
 * Also USEMODULE_INCLUDES
 * Some modules add `USEMODULE_INCLUDES += $(RIOTBASE)/sys/posix/include` should not that be a `posix_headers` dependencies somehow ?
-*
+* CFLAGS += -DSOCK_HAS_IPV6 if two modules are included
+* CFLAGS config for embunit (config is for the header). It may be movable to a C file by having a function pointer.
+  Or at least having namespaced configuration.
+* LINKFLAGS += -u_printf_float if module printf_float and USE_NANO_SPECS.
+* BOARD_native: INCLUDE sys/libc/include
+* include other module that does
+  * USEMODULE_INCLUDES
+  * UNDEF
+  * CFLAGS += fstack-protector
+
+* include makefiles/libc/newlib.mk
 
